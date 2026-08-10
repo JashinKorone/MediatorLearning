@@ -8,6 +8,10 @@ Mingjie Qiu, Zhiyi Tan, Bing-Kun Bao
 
 *The ACM Web Conference 2026 (WWW '26), Dubai, United Arab Emirates*
 
+### Selected for Oral Presentation
+
+[![Oral](https://img.shields.io/badge/WWW%202026-Oral%20Presentation-b31b1b?style=for-the-badge)](https://www2026.thewebconf.org/)
+
 [![Python](https://img.shields.io/badge/Python-3.10-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.2.2-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![CUDA](https://img.shields.io/badge/CUDA-12.1-76B900?logo=nvidia&logoColor=white)](https://developer.nvidia.com/cuda-toolkit)
@@ -237,6 +241,8 @@ python -m tests.test_training   # rarity bands, window labels, metrics, split in
 
 ## Citation
 
+This work was selected for an **oral presentation** at WWW 2026.
+
 ```bibtex
 @inproceedings{qiu2026mediator,
   title     = {Towards Rare Social Event Prediction via Mediator Learning},
@@ -244,7 +250,8 @@ python -m tests.test_training   # rarity bands, window labels, metrics, split in
   booktitle = {Proceedings of the ACM Web Conference 2026 (WWW '26)},
   address   = {Dubai, United Arab Emirates},
   year      = {2026},
-  publisher = {ACM}
+  publisher = {ACM},
+  note      = {Oral presentation}
 }
 ```
 

@@ -1,0 +1,46 @@
+# ---- Data ----
+# GDELT downloads and preprocessed tensors are large; keep them out of version control.
+data/
+!data/README.md
+
+# ---- Outputs ----
+output/
+Checkpoint/
+Output/
+Tensorboard/
+runs/
+logs/
+fig/*.png
+*.cpt
+events.out.tfevents.*
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+venv/
+.venv/
+env/
+ENV/
+
+# ---- IDE ----
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+desktop.ini

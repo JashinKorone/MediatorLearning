@@ -1,0 +1,17 @@
+# Python 3.10
+#
+# The CUDA build of PyTorch comes from the official wheel index. For CUDA 12.1:
+#   pip install torch==2.2.2 --index-url https://download.pytorch.org/whl/cu121
+# For a CPU-only install, plain "pip install torch==2.2.2" is enough.
+torch==2.2.2
+
+# Core scientific stack
+numpy>=1.24,<2.0
+pandas>=2.0
+tqdm>=4.65
+requests>=2.31
+
+# Semantic score of Eq.(2): Sentence-BERT (all-MiniLM-L6-v2).
+# Imported lazily; without it the code falls back to a character n-gram
+# representation and emits a warning, which does not reproduce the reported numbers.
+sentence-transformers>=3.0
